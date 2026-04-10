@@ -1,0 +1,4 @@
+streamlit
+pennylane
+pandas
+matplotlib
